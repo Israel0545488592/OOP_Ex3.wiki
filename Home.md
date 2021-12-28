@@ -68,5 +68,5 @@ Transpose - transposes the graph, flips the edges "inside-out".
 isConnected - returns whether a graph is strongly connected, using DFS and transpose as mentioned above.
 Used for finding the graph's center that would exist only when it is connected.
 
-GUI
+## GUI
 ![github-small](https://github.com/Israel0545488592/OOP_Ex3/blob/master/GUI/Figure_1.png)
