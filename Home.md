@@ -72,11 +72,29 @@ Used for finding the graph's center that would exist only when it is connected.
 The point of the assignment was infact to see the difference between programming languages for the same projects.
 However, it isn't an exact comparison as we have thought out of a more efficiant structre for the graph in this assignment compared to the previous assignment.
 
+The runtime analysis was performed in a computer with the following specs:
+
+| spec          | description                                           |
+|---------------|-------------------------------------------------------|
+| System type   | 64-bit   operating system, x64-based processor        |
+| Processor     | Intel(R) Core(TM) i7-8750H CPU @   2.20GHz   2.20 GHz |
+| Installed RAM | 16,0 GB (15,9 GB usable)                              |
+
 ### Save and Load
+<img src= "https://github.com/Israel0545488592/OOP_Ex3/blob/master/Data/Load.png" width="650" height="350">
+<img src="https://github.com/Israel0545488592/OOP_Ex3/blob/master/Data/save.png " width="650" height="350">
 
 ### Shortest path
+<img src="https://github.com/Israel0545488592/OOP_Ex3/blob/master/Data/shortestpath.png" width="650" height="350">
+
 ### Center
+<img src="https://github.com/Israel0545488592/OOP_Ex3/blob/master/Data/Center.png" width="650" height="350">
+
 ### TSP
- 
+<img src="https://github.com/Israel0545488592/OOP_Ex3/blob/master/Data/TSP.png" width="650" height="350">
+
+
+
 ## GUI
 ![github-small](https://github.com/Israel0545488592/OOP_Ex3/blob/master/GUI/Figure_1.png)
+![github-small](https://github.com/Israel0545488592/OOP_Ex3/blob/master/GUI/Figure_2.png)
